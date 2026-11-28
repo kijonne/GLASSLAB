@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  /* Цветовая палитра GLASS//LAB */
+  --color-bg-primary: #080808;
+  --color-bg-secondary: #121212;
+  --color-bg-elevated: #1A1A1A;
+  --color-accent: #fd4808;
+  --color-accent-hover: #e04007;
+  --color-text-primary: #F5F5F5;
+  --color-text-secondary: #A0A0A0;
+  --color-border: #2A2A2A;
+
+  /* Шрифты */
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Dela Gothic One', 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  margin: 0;
+}
+
+.skew-wrapper {
+  transform: skewY(-2.5deg);
+  transform-origin: bottom;
+}
+
+.skew-content {
+  transform: skewY(2.5deg);
+}
+
+.skew-diagonal {
+  transform: skewY(-3deg);
+}
+
+.skew-diagonal-content {
+  transform: skewY(3deg);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
